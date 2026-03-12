@@ -170,8 +170,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 75ddf2214266f9440af01c8fd577c32b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  prefabObject: {fileID: 0}
-  gate: {fileID: 0}
+  prefabObject: {fileID: 1441538404044053130, guid: 19ce1e3b96715a5469233d3fece998c2, type: 3}
+  gate: {fileID: 7776743769279716486}
+  interval: 3
+  count: 0
+  searchRange: 5
 --- !u!1 &7776743769279716486
 GameObject:
   m_ObjectHideFlags: 0

@@ -6,7 +6,7 @@ public class BallController : MonoBehaviour
 
     void Start()
     {
-        
+        Destroy(gameObject, deleteTime);
     }
 
 }

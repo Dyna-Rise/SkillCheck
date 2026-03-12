@@ -169,4 +169,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd3119c1bcc2c084c9b42ca58c22e325, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  deleteTime: 0
+  deleteTime: 3
